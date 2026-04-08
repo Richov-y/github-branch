@@ -1,1 +1,1 @@
-Hello, i'm Richov-y from main branch.
+Hello, i'm Richov-y from feature/a branch.
